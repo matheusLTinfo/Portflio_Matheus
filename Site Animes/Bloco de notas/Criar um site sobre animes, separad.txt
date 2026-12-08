@@ -1,0 +1,3 @@
+Criar um site sobre animes, separados por categorias de gênero (romance, ação, suspense, drama, mecha, etc...), contendo sinopse de cada um e com informações.
+
+site referência: https://www.animeunited.com.br/
